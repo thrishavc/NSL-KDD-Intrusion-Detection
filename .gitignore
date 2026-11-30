@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Model checkpoints
+models/*.pt
+models/*.pth
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Temporary output and log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
